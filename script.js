@@ -2,12 +2,12 @@
 const WHATSAPP = "";
 
 const SIZES = [
-    { mm: 32, cls: "s32", img: "img/boton-32mm.webp", w: 125, prices: [4, 10.5, 16.5, 30] },
-    { mm: 44, cls: "s44", img: "img/boton-44mm.webp", w: 142, prices: [5, 13.5, 21, 40] },
-    { mm: 56, cls: "s56", img: "img/boton-56mm.webp", w: 160, prices: [6, 16, 25, 48] }
+    { mm: 32, cls: "s32", img: "img/boton-32mm.webp", w: 125, prices: [4, 7.50, 14.00, 30] },
+    { mm: 44, cls: "s44", img: "img/boton-44mm.webp", w: 142, prices: [5, 9.50, 18.00, 40] },
+    { mm: 56, cls: "s56", img: "img/boton-56mm.webp", w: 160, prices: [6, 11.50, 22.00, 48] }
 ];
 const QTY = [1, 3, 5, 10];
-const NAMES = ["Unitário", "Kit 3 un.", "Kit 5 un.", "Kit 10 un."];
+const NAMES = ["Unitário", "Kit 2 un.", "Kit 4 un.", "Kit 10 un. (atacado)"];
 
 const money = v => "R$ " + v.toFixed(2).replace(".", ",");
 function el(tag, cls, text) {
@@ -45,7 +45,7 @@ document.querySelectorAll("[data-wa]").forEach(a => {
 });
 
 document.getElementById("run").textContent =
-    "✦ Botons de metal ✦ 32 mm ✦ 44 mm ✦ 56 mm ✦ Kits com desconto ✦ Película brilhante ✦ Sua arte ou a nossa ".repeat(4);
+    "✦ Kits com preços especiais ✦ Sua arte, nossa produção ✦ Sua arte ganha forma aqui ✦ Personalizados para você ".repeat(4);
 
 document.getElementById("logo").addEventListener("click", e => {
     const l = e.currentTarget;
