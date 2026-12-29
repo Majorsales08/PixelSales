@@ -480,6 +480,12 @@ footer {
     box-shadow: 6px 6px 0 var(--ink)
 }
 
+.fab.ig {
+    bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+    animation: none
+}
+
 @keyframes ring {
 
     0%,

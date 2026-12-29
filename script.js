@@ -32,14 +32,19 @@ SIZES.forEach(s => {
         tr.append(a, b); table.append(tr);
     });
     const link = el("a", "btn alt", "Orçar " + s.mm + " mm");
-    link.dataset.wa = "Olá, Pixel Sales! Quero um orçamento de botons de " + s.mm + " mm.";
+    link.dataset.wa = "Olá, Pixel Sales! Quero um orçamento/pedido de botons de " + s.mm + " mm.";
     card.append(pic, el("h3", null, s.mm + " mm"), el("p", "kind", "Metal · alfinete"), table, link);
     grid.append(card);
 });
 
 // Todos os links de WhatsApp saem daqui
 document.querySelectorAll("[data-wa]").forEach(a => {
-    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.wa);
+    const mensagem = a.dataset.wa ||
+        "Olá! Vim pelo site da Pixel Sales e gostaria de fazer um orçamento.";
+
+    a.href = "https://pixelsaleswts.marjoryssantos9.workers.dev/?text=" +
+        encodeURIComponent(mensagem);
+
     a.target = "_blank";
     a.rel = "noopener noreferrer";
 });
@@ -51,4 +56,13 @@ document.getElementById("logo").addEventListener("click", e => {
     const l = e.currentTarget;
     l.classList.add("spin");
     l.addEventListener("animationend", () => l.classList.remove("spin"), { once: true });
+});
+
+// Usuário do Instagram, sem o @. Exemplo: "pixelsales"
+const INSTAGRAM = "@pixel.sales014";
+
+document.querySelectorAll("[data-ig]").forEach(a => {
+  a.href = "https://www.instagram.com/" + '@pixel.sales014';
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
 });
