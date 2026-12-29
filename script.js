@@ -59,10 +59,10 @@ document.getElementById("logo").addEventListener("click", e => {
 });
 
 
-const INSTAGRAM = "@pixel.sales014";
+const INSTAGRAM = "pixel.sales014";
 
 document.querySelectorAll("[data-ig]").forEach(a => {
-  a.href = "https://www.instagram.com/@pixel.sales014" + '@pixel.sales014';
+  a.href = "https://www.instagram.com/" + 'pixel.sales014';
   a.target = "_blank";
   a.rel = "noopener noreferrer";
 });
